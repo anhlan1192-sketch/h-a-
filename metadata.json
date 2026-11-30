@@ -1,0 +1,6 @@
+{
+  "name": "Hóa Học 12 – Chinh Phục Điểm Cao",
+  "description": "Trợ lý AI học tập và luyện thi Tốt nghiệp THPT môn Hóa học 12 theo chương trình Kết nối tri thức với cuộc sống, phát triển bởi cô Lan Anh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
